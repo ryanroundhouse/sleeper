@@ -17,7 +17,7 @@
     13
   ],
   "total_unrostered_players": 413,
-  "generated_at": "2026-12-02 06:00:14",
+  "generated_at": "2026-12-03 06:00:12",
   "players": [
     {
       "player_id": "4017",
@@ -10406,7 +10406,7 @@
       },
       "season_stats": {
         "sack": 22.0,
-        "qb_hit": 69.0,
+        "qb_hit": 70.0,
         "def_forced_punts": 45.0,
         "pos_rank_std": 10989.0,
         "gp": 11.0,
@@ -10910,7 +10910,7 @@
         },
         "week_12": {
           "sack": 1.0,
-          "qb_hit": 6.0,
+          "qb_hit": 7.0,
           "def_forced_punts": 4.0,
           "fg_blkd": 1.0,
           "pos_rank_std": 999.0,
@@ -16267,7 +16267,7 @@
         "pts_allow": 218.0,
         "def_pr": 23.0,
         "fan_pts_allow_k": 84.0,
-        "def_st_tkl_solo": 46.0,
+        "def_st_tkl_solo": 45.0,
         "yds_allow_350_399": 4.0,
         "def_pr_ypa": 100.99,
         "pts_std": 82.0,
@@ -16779,7 +16779,7 @@
           "pts_allow": 10.0,
           "def_pr": 3.0,
           "fan_pts_allow_k": 3.0,
-          "def_st_tkl_solo": 5.0,
+          "def_st_tkl_solo": 4.0,
           "def_pr_ypa": 11.33,
           "pts_std": 5.0,
           "def_kr_ypa": 23.67,
@@ -20345,12 +20345,12 @@
         "gp": 11.0,
         "penalty": 79.0,
         "sack_yd": 185.0,
-        "tkl_ast": 289.0,
+        "tkl_ast": 291.0,
         "pos_rank_half_ppr": 10989.0,
         "def_kr_yd": 1116.0,
         "pts_allow": 252.0,
         "fan_pts_allow_k": 90.0,
-        "def_st_tkl_solo": 43.0,
+        "def_st_tkl_solo": 42.0,
         "pts_std": 74.0,
         "def_kr_ypa": 252.28000000000003,
         "yds_allow_200_299": 3.0,
@@ -20367,8 +20367,8 @@
         "pts_half_ppr": 74.0,
         "def_pass_def": 45.0,
         "fan_pts_allow_te": 102.7,
-        "tkl": 651.0,
-        "tkl_solo": 362.0,
+        "tkl": 652.0,
+        "tkl_solo": 361.0,
         "fan_pts_allow": 1043.64,
         "td": 32.0,
         "pts_ppr": 74.0,
@@ -20839,14 +20839,14 @@
           "def_pr_yd": 26.0,
           "penalty": 5.0,
           "sack_yd": 9.0,
-          "tkl_ast": 28.0,
+          "tkl_ast": 30.0,
           "pos_rank_half_ppr": 999.0,
           "def_kr_yd": 80.0,
           "pts_allow": 10.0,
           "def_4_and_stop": 2.0,
           "def_pr": 2.0,
           "fan_pts_allow_k": 4.0,
-          "def_st_tkl_solo": 4.0,
+          "def_st_tkl_solo": 3.0,
           "def_pr_ypa": 13.0,
           "pts_std": 14.0,
           "int_ret_yd": 45.0,
@@ -20868,8 +20868,8 @@
           "def_pass_def": 9.0,
           "yds_allow_300_349": 1.0,
           "fum_rec": 2.0,
-          "tkl": 62.0,
-          "tkl_solo": 34.0,
+          "tkl": 63.0,
+          "tkl_solo": 33.0,
           "fan_pts_allow": 59.3,
           "td": 5.0,
           "pts_ppr": 14.0,
@@ -23814,7 +23814,7 @@
         "fan_pts_allow_wr": 400.59999999999997,
         "tkl_loss": 64.0,
         "pts_half_ppr": 63.0,
-        "def_pass_def": 46.0,
+        "def_pass_def": 47.0,
         "fum_rec": 5.0,
         "fan_pts_allow_te": 170.20000000000002,
         "tkl": 747.0,
@@ -24360,7 +24360,7 @@
           "fan_pts_allow_wr": 46.2,
           "tkl_loss": 7.0,
           "pts_half_ppr": 9.0,
-          "def_pass_def": 5.0,
+          "def_pass_def": 6.0,
           "fan_pts_allow_te": 15.5,
           "tkl": 81.0,
           "tkl_solo": 35.0,
@@ -52014,7 +52014,7 @@
         "cmp_pct": 220.59999999999997,
         "gp": 4.0,
         "off_snp": 127.0,
-        "pass_air_yd": 145.0,
+        "pass_air_yd": 150.0,
         "pass_att": 54.0,
         "pass_cmp": 33.0,
         "pass_fd": 15.0,
@@ -52218,7 +52218,7 @@
           "h1_pass_yd": 114.0,
           "rush_lng": 12.0,
           "pass_int": 1.0,
-          "pass_air_yd": 65.0,
+          "pass_air_yd": 70.0,
           "pos_rank_std": 15.0,
           "gp": 1.0,
           "tm_def_snp": 73.0,
@@ -64859,7 +64859,7 @@
       "player_info": {
         "name": "Elijah Mitchell",
         "position": "RB",
-        "team": "PHI",
+        "team": null,
         "years_exp": 5,
         "fantasy_positions": [
           "RB"
@@ -75227,7 +75227,7 @@
       "player_info": {
         "name": "Devin Duvernay",
         "position": "WR",
-        "team": "ARI",
+        "team": null,
         "years_exp": 6,
         "fantasy_positions": [
           "WR"
@@ -83813,7 +83813,7 @@
       "player_info": {
         "name": "AJ Dillon",
         "position": "RB",
-        "team": null,
+        "team": "PHI",
         "years_exp": 6,
         "fantasy_positions": [
           "RB"
@@ -90340,7 +90340,7 @@
       "player_info": {
         "name": "Marquez Valdes-Scantling",
         "position": "WR",
-        "team": null,
+        "team": "DAL",
         "years_exp": 8,
         "fantasy_positions": [
           "WR"
@@ -91541,7 +91541,7 @@
       "player_info": {
         "name": "Dare Ogunbowale",
         "position": "RB",
-        "team": null,
+        "team": "HOU",
         "years_exp": 9,
         "fantasy_positions": [
           "RB"
@@ -108610,7 +108610,7 @@
       "player_info": {
         "name": "Craig Reynolds",
         "position": "RB",
-        "team": null,
+        "team": "TB",
         "years_exp": 7,
         "fantasy_positions": [
           "RB"
