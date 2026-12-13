@@ -18,7 +18,7 @@
     14
   ],
   "total_unrostered_players": 429,
-  "generated_at": "2026-12-12 06:00:13",
+  "generated_at": "2026-12-13 06:00:14",
   "players": [
     {
       "player_id": "4017",
@@ -96103,7 +96103,7 @@
       "player_info": {
         "name": "Lil'Jordan Humphrey",
         "position": "WR",
-        "team": null,
+        "team": "DEN",
         "years_exp": 7,
         "fantasy_positions": [
           "WR"
