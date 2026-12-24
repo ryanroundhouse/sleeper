@@ -20,7 +20,7 @@
     16
   ],
   "total_unrostered_players": 446,
-  "generated_at": "2026-12-23 06:00:12",
+  "generated_at": "2026-12-24 06:00:14",
   "players": [
     {
       "player_id": "4017",
@@ -24665,7 +24665,7 @@
       },
       "season_stats": {
         "sack": 35.0,
-        "qb_hit": 108.0,
+        "qb_hit": 109.0,
         "def_forced_punts": 52.0,
         "pos_rank_std": 13986.0,
         "gp": 14.0,
@@ -25301,7 +25301,7 @@
         },
         "week_15": {
           "sack": 5.0,
-          "qb_hit": 8.0,
+          "qb_hit": 9.0,
           "def_forced_punts": 3.0,
           "pos_rank_std": 999.0,
           "gp": 1.0,
@@ -34878,7 +34878,7 @@
         "def_pr_yd": 312.0,
         "penalty": 88.0,
         "sack_yd": 238.0,
-        "tkl_ast": 416.0,
+        "tkl_ast": 418.0,
         "pos_rank_half_ppr": 13986.0,
         "def_kr_yd": 1464.0,
         "pts_allow": 366.0,
@@ -34905,9 +34905,9 @@
         "pts_half_ppr": 75.0,
         "def_pass_def": 64.0,
         "fan_pts_allow_te": 142.1,
-        "tkl": 922.0,
+        "tkl": 923.0,
         "blk_kick": 2.0,
-        "tkl_solo": 506.0,
+        "tkl_solo": 505.0,
         "fan_pts_allow": 1410.5600000000002,
         "td": 31.0,
         "pts_ppr": 75.0,
@@ -35501,7 +35501,7 @@
           "gp": 1.0,
           "penalty": 6.0,
           "sack_yd": 17.0,
-          "tkl_ast": 26.0,
+          "tkl_ast": 28.0,
           "pos_rank_half_ppr": 999.0,
           "def_kr_yd": 163.0,
           "pts_allow": 25.0,
@@ -35526,8 +35526,8 @@
           "def_pass_def": 3.0,
           "yds_allow_300_349": 1.0,
           "fan_pts_allow_te": 10.9,
-          "tkl": 59.0,
-          "tkl_solo": 33.0,
+          "tkl": 60.0,
+          "tkl_solo": 32.0,
           "fan_pts_allow": 99.74,
           "td": 2.0,
           "pts_ppr": 3.0,
@@ -97568,7 +97568,7 @@
       "player_info": {
         "name": "Cooper Rush",
         "position": "QB",
-        "team": null,
+        "team": "PIT",
         "years_exp": 9,
         "fantasy_positions": [
           "QB"
@@ -113509,7 +113509,7 @@
       "player_info": {
         "name": "Marquez Valdes-Scantling",
         "position": "WR",
-        "team": "DAL",
+        "team": null,
         "years_exp": 8,
         "fantasy_positions": [
           "WR"
@@ -128219,7 +128219,7 @@
       "player_info": {
         "name": "DeAndre Carter",
         "position": "WR",
-        "team": "DET",
+        "team": null,
         "years_exp": 11,
         "fantasy_positions": [
           "WR"
