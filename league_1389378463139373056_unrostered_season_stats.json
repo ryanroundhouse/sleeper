@@ -21,7 +21,7 @@
     17
   ],
   "total_unrostered_players": 460,
-  "generated_at": "2026-12-29 13:00:14",
+  "generated_at": "2026-12-30 06:00:12",
   "players": [
     {
       "player_id": "11786",
@@ -56150,7 +56150,7 @@
         "pos_rank_ppr": 1530.0,
         "rec_rz_tgt": 4.0,
         "off_snp": 249.0,
-        "rush_yac": 97.0,
+        "rush_yac": 103.0,
         "pts_half_ppr": 51.599999999999994,
         "rec_air_yd": -33.0,
         "rec_ypr": 43.67,
@@ -56182,7 +56182,8 @@
         "kr_ypa": 71.0,
         "st_snp": 12.0,
         "q1_rec_yd": 6.0,
-        "fum": 1.0
+        "fum": 1.0,
+        "rush_btkl": 1.0
       },
       "weekly_stats": {
         "week_1": {
@@ -56546,9 +56547,11 @@
           "pts_ppr": 1.0,
           "pts_std": 1.0,
           "rush_att": 2.0,
+          "rush_btkl": 1.0,
           "rush_fd": 1.0,
           "rush_lng": 8.0,
           "rush_rec_yd": 10.0,
+          "rush_yac": 6.0,
           "rush_yd": 10.0,
           "rush_ypa": 5.0,
           "st_snp": 4.0,
@@ -125266,7 +125269,7 @@
         "rush_att": 6.0,
         "rush_lng": 13.0,
         "rush_rec_yd": 20.0,
-        "rush_yac": 7.0,
+        "rush_yac": 10.0,
         "rush_yd": 16.0,
         "rush_ypa": 10.0,
         "bonus_rec_rb": 1.0,
@@ -125528,6 +125531,7 @@
           "rush_att": 1.0,
           "rush_lng": 3.0,
           "rush_rec_yd": 3.0,
+          "rush_yac": 3.0,
           "rush_yd": 3.0,
           "rush_ypa": 3.0,
           "st_snp": 16.0,
@@ -133875,7 +133879,7 @@
       "player_info": {
         "name": "Beaux Collins",
         "position": "WR",
-        "team": null,
+        "team": "PHI",
         "years_exp": 1,
         "fantasy_positions": [
           "WR"
