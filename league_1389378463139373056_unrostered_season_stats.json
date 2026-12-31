@@ -21,7 +21,7 @@
     17
   ],
   "total_unrostered_players": 460,
-  "generated_at": "2026-12-30 06:00:12",
+  "generated_at": "2026-12-31 06:00:13",
   "players": [
     {
       "player_id": "11786",
@@ -15121,7 +15121,7 @@
         "fan_pts_allow_wr": 447.4,
         "tkl_loss": 101.0,
         "pts_half_ppr": 120.0,
-        "def_pass_def": 71.0,
+        "def_pass_def": 72.0,
         "fan_pts_allow_te": 195.3,
         "tkl": 920.0,
         "tkl_solo": 482.0,
@@ -15787,7 +15787,7 @@
           "fan_pts_allow_wr": 33.9,
           "tkl_loss": 13.0,
           "pts_half_ppr": 19.0,
-          "def_pass_def": 3.0,
+          "def_pass_def": 4.0,
           "yds_allow_300_349": 1.0,
           "fum_rec": 1.0,
           "fan_pts_allow_te": 14.7,
@@ -26415,7 +26415,7 @@
       },
       "season_stats": {
         "sack": 33.0,
-        "qb_hit": 85.0,
+        "qb_hit": 84.0,
         "def_forced_punts": 48.0,
         "pos_rank_std": 14985.0,
         "gp": 15.0,
@@ -27081,7 +27081,7 @@
         },
         "week_16": {
           "sack": 4.0,
-          "qb_hit": 10.0,
+          "qb_hit": 9.0,
           "def_forced_punts": 3.0,
           "pos_rank_std": 999.0,
           "gp": 1.0,
@@ -38243,7 +38243,7 @@
         "pts_allow": 378.0,
         "def_4_and_stop": 12.0,
         "fan_pts_allow_k": 140.0,
-        "def_st_tkl_solo": 63.0,
+        "def_st_tkl_solo": 62.0,
         "pts_std": 78.0,
         "ff": 9.0,
         "def_kr_ypa": 405.4,
@@ -38907,7 +38907,7 @@
           "pts_allow": 41.0,
           "def_pr": 2.0,
           "fan_pts_allow_k": 13.0,
-          "def_st_tkl_solo": 3.0,
+          "def_st_tkl_solo": 2.0,
           "def_pr_ypa": 14.0,
           "pts_std": -3.0,
           "def_kr_ypa": 24.71,
@@ -104342,7 +104342,7 @@
         "gp": 9.0,
         "idp_tkl": 1.0,
         "idp_tkl_solo": 1.0,
-        "off_snp": 131.0,
+        "off_snp": 115.0,
         "pts_half_ppr": 9.4,
         "pts_idp": 2.0,
         "pts_ppr": 12.4,
@@ -104361,10 +104361,10 @@
         "rec_ypr": 31.33,
         "rec_ypt": 22.0,
         "rush_rec_yd": 64.0,
-        "st_snp": 24.0,
-        "tm_def_snp": 581.0,
-        "tm_off_snp": 570.0,
-        "tm_st_snp": 228.0,
+        "st_snp": 20.0,
+        "tm_def_snp": 513.0,
+        "tm_off_snp": 509.0,
+        "tm_st_snp": 201.0,
         "gs": 2.0,
         "h1_rec_yd": 7.0,
         "rec_0_4": 2.0
@@ -104540,7 +104540,6 @@
           "gms_active": 1.0,
           "gp": 1.0,
           "gs": 1.0,
-          "off_snp": 16.0,
           "pos_rank_half_ppr": 100.0,
           "pos_rank_ppr": 100.0,
           "pos_rank_std": 100.0,
@@ -104556,11 +104555,7 @@
           "rec_yd": 4.0,
           "rec_ypr": 4.0,
           "rec_ypt": 4.0,
-          "rush_rec_yd": 4.0,
-          "st_snp": 4.0,
-          "tm_def_snp": 68.0,
-          "tm_off_snp": 61.0,
-          "tm_st_snp": 27.0
+          "rush_rec_yd": 4.0
         }
       },
       "weeks_played": 4,
@@ -109806,7 +109801,7 @@
       "player_info": {
         "name": "Michael Badgley",
         "position": "K",
-        "team": "PIT",
+        "team": null,
         "years_exp": 8,
         "fantasy_positions": [
           "K"
@@ -124447,7 +124442,7 @@
       "player_info": {
         "name": "Carlos Washington Jr.",
         "position": "RB",
-        "team": null,
+        "team": "MIA",
         "years_exp": 3,
         "fantasy_positions": [
           "RB"
@@ -144312,7 +144307,7 @@
       "player_info": {
         "name": "Jerome Ford",
         "position": "RB",
-        "team": "ARI",
+        "team": null,
         "years_exp": 4,
         "fantasy_positions": [
           "RB"
